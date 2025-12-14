@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Deal Finder</title>
+</head>
+<body>
+<h1>Deal Finder</h1>
+<button id="btn">Test Backend</button>
+<pre id="output"></pre>
+
+
+<script>
+const btn = document.getElementById('btn');
+const output = document.getElementById('output');
+
+
+btn.onclick = async () => {
+const res = await fetch('REPLACE_WITH_RENDER_URL/api/search');
+const data = await res.json();
+output.textContent = JSON.stringify(data, null, 2);
+};
+</script>
+</body>
+</html>
